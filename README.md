@@ -17,7 +17,7 @@ This demo walks through an evaluator's end-to-end workflow:
 
 1. **Upload CSV**: Import a collection of ideas into the web application.
 
-2.** Prioritize Metrics**: Customize evaluation criteria and assign weights based on business priorities.
+2. ** Prioritize Metrics**: Customize evaluation criteria and assign weights based on business priorities.
 
 3. **AI Analysis:** Automatically filter spam and evaluate ideas against circular economy principles.
 
