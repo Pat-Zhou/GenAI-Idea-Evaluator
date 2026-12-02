@@ -1,11 +1,15 @@
 ## Getting Started
 
-After cloning the repository, set up and run the frontend and backend separately.
+After cloning the repository, set up and run the backend and frontend separately.
+
+### Backend Setup
+- `cd backend` to navigate to the backend directory.
+- `npm install` to install the dependencies.
+- Set your OpenAI API key as an environment variable. For detailed instructions, refer to the [OpenAI API Quickstart Guide](https://platform.openai.com/docs/quickstart?context=node).
+- `npm start` to start the backend.
+- (Optional) Visit `http://localhost:4000/healthcheck` to verify that the backend is running properly.
 
 ### Frontend Setup
-
-Running the frontend in development mode is recommended.
-
 - `cd frontend` — Navigate to the frontend directory.
 - `npm install` — Install the required dependencies.
 - `npm run dev` — Start the development server.
