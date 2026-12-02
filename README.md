@@ -15,7 +15,6 @@ After cloning the repository, set up and run the backend and frontend separately
 - `npm run dev` — Start the development server.
 - Open `http://localhost:3000` in your browser to access the application.
 
-
 ### Demo: AI-Powered Idea Evaluation and Ranking
 
 This demo walks through an evaluator's end-to-end workflow:
